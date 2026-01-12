@@ -1,1 +1,2 @@
-Welcome to the str0m wiki!
+[PR requirements
+](https://github.com/algesten/str0m/wiki/PR-requirements)
