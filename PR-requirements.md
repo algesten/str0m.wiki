@@ -1,5 +1,3 @@
-# PR Requirements
-
 This page describes what is required to land a PR in str0m without it being altered by maintainers.
 
 ## CI
